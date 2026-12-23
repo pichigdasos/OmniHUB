@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/37b14d/Rn-iqukylLvvIwG3"))()
+-- no intentes Robar el Codigo De OmniHub, esta Protegido
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/a8c1cb69c826406b68ef171f75e539169afe1de1d9592460c04e3366935e4f27/download"))()
